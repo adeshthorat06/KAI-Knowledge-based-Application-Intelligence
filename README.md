@@ -6,4 +6,4 @@ The system exposes secure REST APIs for creating and managing applications, trac
 
 KAI also provides analytical insights such as application success rate, average response time, and trend analysis to help users make data-driven decisions during their job search. Role-based access control ensures secure separation between student and administrative actions.
 
-The project is designed using real-world backend engineering practices with a focus on scalability, security, and clean architecture. It demonstrates strong backend concepts such as authentication, authorization, background processing, caching, and API validation.
+The project is designed using real-world backend engineering practices with a focus on scalability, security, and clean architecture. It demonstrates strong backend concepts such as authentication, authorization, background processing, caching, and API valid
